@@ -1,92 +1,103 @@
-<!doctype html>
-<html lang="uk">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Інформація для мешканців Новогродівської громади щодо пошкодженого та знищеного внаслідок війни житла, державних програм підтримки й консультацій.">
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Житло та майно, пошкоджене внаслідок війни: єВідновлення, Міжнародний реєстр збитків (RD4U), житловий ваучер на 2 млн грн, консультації для мешканців Новогродівської громади.">
 <title>Житло та майно, пошкоджене внаслідок війни | Новогродівська громада</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Fira+Sans:wght@400;600&display=swap&subset=cyrillic">
 <style>
-:root{--ink:#101828;--muted:#667085;--brand:#263f63;--deep:#1b304d;--mint:#e8eef5;--paper:#f4f6f9;--line:#dce3eb;--white:#fff;--focus:#d6b66d;--base:16px}
-*{box-sizing:border-box}html{font-size:var(--base);scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
-a{color:#1b304d;text-underline-offset:3px}a:hover{color:#263f63}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.skip{position:absolute;left:1rem;top:-5rem;background:#fff;color:#111;padding:.75rem 1rem;border-radius:.5rem;z-index:20}.skip:focus{top:1rem}
-.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
-.top{background:var(--deep);color:#e8eef5;font-size:.9rem}.top .wrap{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-header{background:#fff;border-bottom:1px solid var(--line)}.head{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding: .8rem 0}
-.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.2}.mark{width:44px;height:44px;border-radius:14px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.2rem}.brand small{display:block;color:var(--muted);font-weight:500;font-size:.76rem;margin-top:.2rem}
-.tools{display:flex;gap:.4rem;flex-wrap:wrap}.tools button{border:1px solid #cbd5e1;background:#fff;color:#16345c;border-radius:999px;padding:.45rem .7rem;min-height:40px;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer}.tools button[aria-pressed=true],.tools button:hover{background:var(--mint);border-color:var(--brand)}
-.hero{background:linear-gradient(115deg,#1b304d,#263f63 65%,#8da3bd);color:#fff;padding:clamp(3rem,7vw,5.2rem) 0;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff30;border-radius:50%;right:-100px;top:-230px;box-shadow:0 0 0 40px #ffffff09,0 0 0 80px #ffffff08}
-.hero .wrap{position:relative;z-index:1;max-width:1100px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#dceaff}
-h1{font-size:clamp(2.35rem,5vw,4rem);line-height:1.08;letter-spacing:-.035em;margin:.7rem 0 1rem}.hero p{font-size:clamp(1.05rem,2vw,1.2rem);max-width:760px;color:#edf4ff;margin:0}
-main{padding:2.7rem 0 4rem}.intro{display:grid;grid-template-columns:1.25fr .75fr;gap:1.5rem;align-items:stretch;margin-bottom:2.4rem}
-h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 .8rem}h3{font-size:1.15rem;line-height:1.35;margin:0 0 .6rem}
-.lead{font-size:1.08rem;color:#405665}.notice{background:var(--mint);border-left:4px solid var(--brand);padding:1.2rem 1.35rem;border-radius:0 14px 14px 0}.notice strong{display:block;margin-bottom:.35rem}
-.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem;margin:1.2rem 0;box-shadow:0 5px 18px #16345c0d}
-.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.25rem}.step-num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--mint);color:var(--brand);font-weight:850;margin-bottom:.7rem}
-.cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--brand);color:#fff!important;text-decoration:none;font-weight:800;padding:.85rem 1.15rem;border-radius:999px;margin-top:.4rem}.cta:hover{background:var(--deep)}
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.contact-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.25rem}.contact-card p{color:var(--muted);margin:.3rem 0}.phone{font-size:1.2rem;font-weight:800;display:inline-block;margin:.3rem .7rem .3rem 0}
-.laws{padding-left:1.25rem}.laws li{padding:.35rem 0 .55rem}.small-note{font-size:.92rem;color:var(--muted);background:#e8eef5;border-radius:12px;padding:1rem 1.1rem;margin-top:1.2rem}
-footer{background:#073b91;color:#e5efff;padding:1.5rem 0;font-size:.9rem}
-body.contrast{--ink:#000;--muted:#111;--brand:#000;--deep:#000;--mint:#ff0;--paper:#fff;--line:#000}body.contrast .hero,body.contrast footer,body.contrast .top{background:#000!important;color:#fff}body.contrast .hero p{color:#fff}body.contrast .panel,body.contrast .step,body.contrast .contact-card,body.contrast .notice{background:#fff;color:#000;border:2px solid #000}body.contrast .panel p,body.contrast .contact-card p{color:#000}
-body.gray{filter:grayscale(1)}body.easy-font,body.easy-font *{font-family:Arial,Verdana,sans-serif!important;letter-spacing:.015em}
-@media(max-width:760px){.intro{grid-template-columns:1fr}.contact-grid,.steps{grid-template-columns:1fr}.top .wrap{padding:.5rem 0;align-items:flex-start;flex-direction:column;gap:.15rem}.tools{width:100%}.tools button{flex:1 1 auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-</style>
-</head>
-<body>
+:root{--n:#1F3A5F;--a:#F2A541;--bg:#F7F5F0;--l:#E3DDD0;--t:#1B2A3A;--m:#506070;color-scheme:light}
+*{box-sizing:border-box}html{font-size:100%}body{margin:0;background:var(--bg);color:var(--t);font:400 1.1rem/1.6 'Fira Sans',system-ui,Arial,sans-serif}
+body.rf{font-family:Verdana,Arial,sans-serif;letter-spacing:.03em;line-height:1.85}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.2;margin:0}body.rf h1,body.rf h2,body.rf h3{font-family:Verdana,Arial,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding:0 18px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.tb{background:#14263F;color:#fff;padding:8px 0}.tb .w{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.tb b{font:600 .95rem 'Fira Sans'}
+.tb button{font:600 .9rem 'Fira Sans',sans-serif;background:transparent;color:#fff;border:2px solid #fff;border-radius:8px;padding:4px 12px;cursor:pointer;margin-left:6px}.tb button[aria-pressed="true"]{background:#fff;color:#14263F}
+header{background:var(--n);color:#fff;padding:34px 0 40px}header h1{font-size:clamp(1.9rem,5.5vw,3.2rem);margin-bottom:12px}header p{margin:0;font-size:1.25rem;max-width:46ch;color:#D6E0EE}
+.key{display:inline-block;margin-top:16px;background:var(--a);color:#14263F;font:700 1.1rem Bitter,serif;border-radius:30px;padding:6px 18px}
+section{padding:34px 0 6px}h2{font-size:1.9rem;margin-bottom:8px}.sub{margin:0 0 16px;color:var(--m)}
+.warn{background:#fff;border-left:6px solid var(--a);border-radius:8px;padding:14px 18px;margin:24px 0 0}
+.q{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}.q button{font:600 1rem 'Fira Sans',sans-serif;background:#fff;border:2px solid var(--n);color:var(--n);border-radius:24px;padding:9px 18px;cursor:pointer}.q button[aria-pressed="true"]{background:var(--n);color:#fff}
+.box{background:#fff;border:2px solid var(--a);border-radius:16px;padding:22px}.box h3{font-size:1.5rem;margin-bottom:10px}.box ol{margin:10px 0 0;padding-left:22px}.box li{margin-bottom:6px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+a.t{display:inline-block;background:var(--n);color:#fff;text-decoration:none;font:700 1.2rem Bitter,serif;padding:8px 18px;border-radius:10px}a.t.o{background:var(--a);color:#14263F}
+a.l{color:var(--n);font-weight:600}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+details{background:#fff;border:2px solid var(--l);border-radius:14px;padding:14px 18px;margin-bottom:12px}details[open]{border-color:var(--n)}
+summary{cursor:pointer;font:600 1.25rem Bitter,serif}details p{margin:10px 0 0}details ol,details ul{margin:10px 0 0;padding-left:22px}details li{margin-bottom:6px}
+.big{font:700 2.4rem Bitter,serif;color:var(--n)}
+.ck label{display:block;background:#fff;border:2px solid var(--l);border-radius:12px;padding:12px 16px;margin-bottom:10px}.ck fieldset{border:0;padding:0;margin:0}
+.ck legend{font-weight:600;margin-bottom:8px}.ck .yn{display:flex;gap:10px}.ck .yn label{margin:0;cursor:pointer;flex:none}.ck input{accent-color:var(--n);margin-right:6px}
+.res{margin-top:14px;padding:16px 20px;border-radius:12px;font-weight:600;background:#fff;border:2px solid var(--n)}.res.ok{border-color:#2C8C5A}.res.no{border-color:#C9503A}
+.c{background:#fff;border:2px solid var(--l);border-radius:14px;padding:16px 20px}.c h3{font-size:1.15rem;margin-bottom:6px}.c a{display:block;font:700 1.35rem Bitter,serif;color:var(--n);text-decoration:none}.c small{display:block;color:var(--m)}
+.law li{margin-bottom:8px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #C9503A;outline-offset:2px}
+footer{padding:26px 0 50px;color:var(--m);font-size:.95rem}
+body.hc{--n:#FFE600;--a:#FFE600;--bg:#000;--l:#FFE600;--t:#FFE600;--m:#FFE600}body.hc header,body.hc .tb{background:#000;border-bottom:3px solid #FFE600}body.hc header p{color:#FFE600}
+body.hc .warn,body.hc .box,body.hc details,body.hc .c,body.hc .ck label,body.hc .res,body.hc .q button{background:#000;color:#FFE600}body.hc a.t,body.hc .key,body.hc .q button[aria-pressed="true"]{background:#FFE600;color:#000}body.hc .tb button{color:#FFE600;border-color:#FFE600}body.hc .tb button[aria-pressed="true"]{background:#FFE600;color:#000}
+body.bw{filter:grayscale(1)}
+</style></head><body>
 <a class="skip" href="#main">Перейти до основного вмісту</a>
-<div class="top"><div class="wrap"><span>Новогродівська громада</span><span>Інформація та консультації для мешканців</span></div></div>
-<header><div class="wrap head">
-<a class="brand" href="#top" aria-label="Житло та майно — на початок сторінки"><span class="mark" aria-hidden="true">⌂</span><span>Житло та майно<small>Інформація для мешканців громади</small></span></a>
-<div class="tools" role="group" aria-label="Налаштування доступності">
-<button id="down" type="button" aria-label="Зменшити розмір тексту">A−</button><button id="up" type="button" aria-label="Збільшити розмір тексту">A+</button><button id="contrast" type="button" aria-pressed="false">Контраст</button><button id="font" type="button" aria-pressed="false">Читабельний шрифт</button><button id="gray" type="button" aria-pressed="false">Без кольору</button><button id="reset" type="button">Скинути</button>
-</div></div></header>
-<section class="hero" id="top"><div class="wrap"><div class="eyebrow">Інформація для мешканців Новогродівської громади</div><h1>Житло та майно, пошкоджене внаслідок війни</h1><p>Державні механізми підтримки, важлива інформація, консультації та корисні контакти для власників житла.</p></div></section>
-<main id="main"><div class="wrap">
-<section class="intro" aria-labelledby="about">
-<div><h2 id="about">Інформація для мешканців громади</h2><p class="lead">Війна завдала значної шкоди житлу українців. Для власників пошкоджених або знищених осель держава передбачає механізми фіксації збитків і житлової підтримки.</p><p>На цій сторінці зібрано довідкову інформацію про державну програму «єВідновлення», консультаційні контакти та нормативно-правові акти. Інформація стосується також мешканців Новогродівської громади, які через окупацію були змушені виїхати та вирішують житлові питання.</p></div>
-<aside class="notice"><strong>Важливо для мешканців Новогродівської громади</strong>Громада перебуває в тимчасовій окупації. Можливість скористатися конкретною процедурою залежить від місця розташування житла, його статусу та чинних державних правил. Перед поданням заяви обов’язково перевіряйте актуальні умови на офіційних ресурсах. Не сприймайте загальну інструкцію як підтвердження доступності послуги для житла на тимчасово окупованій території.</aside>
-</section>
-
-<section aria-labelledby="apply"><h2 id="apply">Державна програма «єВідновлення»</h2><p class="lead">«єВідновлення» — державна програма компенсації за пошкоджене або знищене внаслідок бойових дій житло. Порядок звернення та можливість отримання компенсації визначаються чинними умовами програми.</p><h3>Де перевірити інформацію та умови подання заяви?</h3><div class="steps">
-<article class="step"><span class="step-num" aria-hidden="true">01</span><h3>Мобільний застосунок «Дія»</h3><p>Перевірте наявність послуги «єВідновлення», умови її використання та доступність для вашої ситуації.</p></article>
-<article class="step"><span class="step-num" aria-hidden="true">02</span><h3>Портал «Дія»</h3><p>Ознайомтеся з офіційними умовами програми та актуальними роз’ясненнями.</p><a class="cta" href="https://erecovery.diia.gov.ua/" target="_blank" rel="noopener noreferrer">Інформація про єВідновлення <span aria-hidden="true">↗</span></a></article>
-</div></section>
-
-<section class="panel" aria-labelledby="prep"><h2 id="prep">Що варто врахувати?</h2><ul class="laws"><li>Перевіряйте актуальні умови державних програм на офіційних ресурсах: правила та доступність окремих процедур можуть змінюватися.</li><li>Якщо ви перебуваєте за межами громади, скористайтеся дистанційними каналами консультацій, зазначеними на цій сторінці.</li><li>Зберігайте наявні документи на житло та інші матеріали, які можуть стосуватися вашого майна. Перелік документів, необхідних для конкретної процедури, уточнюйте в офіційних джерелах.</li></ul></section>
-
-<section class="panel" aria-labelledby="consult"><h2 id="consult">Консультації для мешканців громади</h2><div class="contact-grid">
-<article class="contact-card"><h3>Відділ з надання адміністративних послуг Новогродівської міської ради</h3><p>З питань адміністративних послуг та інформації щодо програми «єВідновлення».</p><a class="phone" href="tel:+380992781805">099 278 18 05</a></article>
-<article class="contact-card"><h3>Контактний центр</h3><p>Звернення та консультації для мешканців громади.</p><a class="phone" href="tel:+38099961719">099 961 719</a><a class="phone" href="tel:+380988630718">098 863 07 18</a></article>
-</div></section>
-
-<section class="panel" aria-labelledby="legal"><h2 id="legal">Нормативно-правова база</h2><p>Програма «єВідновлення» регулюється такими основними нормативними актами:</p>
-<ol class="laws">
-<li><a href="https://zakon.rada.gov.ua/laws/show/2923-20#Text" target="_blank" rel="noopener noreferrer">Закон України № 2923-IX «Про компенсацію за пошкодження та знищення окремих категорій об’єктів нерухомого майна внаслідок бойових дій, терористичних актів, диверсій, спричинених збройною агресією Російської Федерації проти України…»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/381-2023-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 381 від 21.04.2023 «Про затвердження Порядку надання компенсації для відновлення окремих категорій об’єктів нерухомого майна…»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/600-2023-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 600 від 30.05.2023 «Про затвердження Порядку надання компенсації за знищені об’єкти нерухомого майна»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/473-2022-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 473 від 19.04.2022 «Про затвердження Порядку виконання невідкладних робіт щодо ліквідації наслідків збройної агресії Російської Федерації…»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/815-2025-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 815 від 07.07.2025 «Деякі питання проведення дистанційного обстеження знищених окремих категорій об’єктів нерухомого майна…»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/624-2023-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 624 від 13.06.2023 «Деякі питання забезпечення функціонування Державного реєстру майна, пошкодженого та знищеного…»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/380-2022-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 380 від 26.03.2022 «Про збір, обробку та облік інформації про пошкоджене та знищене нерухоме майно…»</a></li>
-<li><a href="https://zakon.rada.gov.ua/laws/show/z0380-25#Text" target="_blank" rel="noopener noreferrer">Наказ Міністерства розвитку громад та територій України № 376 від 28.02.2025 «Про затвердження Переліку територій, на яких ведуться (велися) бойові дії або тимчасово окупованих Російською Федерацією»</a></li>
-</ol>
-</section>
-
-<section class="panel" aria-labelledby="contacts"><h2 id="contacts">Державні консультаційні ресурси</h2><div class="contact-grid">
-<article class="contact-card"><h3>Урядова гаряча лінія</h3><p>З питань щодо програми «єВідновлення».</p><a class="phone" href="tel:1545">15-45</a></article>
-<article class="contact-card"><h3>Технічна підтримка «Дії»</h3><p>З технічних питань щодо подання заяви.</p><a class="cta" href="https://chat.diia.gov.ua/" target="_blank" rel="noopener noreferrer">Перейти до служби підтримки <span aria-hidden="true">↗</span></a></article>
-</div>
-<p class="small-note">При зверненні будьте готові чітко сформулювати своє питання або проблему, надати необхідні документи (за наявності) та свої контактні дані.</p>
-</section>
-</div></main>
-<footer><div class="wrap">© Новогродівська громада</div></footer>
+<div class="tb"><div class="w"><b>Новогродівська громада</b><div role="group" aria-label="Налаштування доступності"><button type="button" id="am">A−</button><button type="button" id="ap">A+</button><button type="button" data-m="hc" aria-pressed="false">Контраст</button><button type="button" data-m="rf" aria-pressed="false">Читабельний шрифт</button><button type="button" data-m="bw" aria-pressed="false">Без кольору</button><button type="button" id="rs">Скинути</button></div></div></div>
+<header><div class="w"><h1>Житло та майно, пошкоджене внаслідок війни</h1><p>Три шляхи підтримки: єВідновлення, Реєстр збитків і житловий ваучер. Оберіть свою ситуацію й дізнайтеся, з чого почати.</p><span class="key">Ваучер до 2 млн грн для окремих категорій ВПО з ТОТ</span></div></header>
+<main id="main" class="w">
+<div class="warn"><b>Важливо для мешканців Новогродівської громади.</b> Громада перебуває в тимчасовій окупації. Можливість скористатися конкретною процедурою залежить від місця розташування житла, його статусу та чинних державних правил. Перед поданням заяви перевіряйте актуальні умови на офіційних ресурсах. Загальна інструкція не підтверджує доступності послуги для житла на тимчасово окупованій території.</div>
+<section><h2>З чого почати?</h2><p class="sub">Оберіть ситуацію, і ми покажемо, куди звернутися.</p>
+<div class="q" id="q" role="group" aria-label="Оберіть ситуацію"></div><div class="box" id="nb" aria-live="polite"></div></section>
+<section><h2>Три шляхи підтримки</h2>
+<details id="erec"><summary>1. «єВідновлення»: компенсація за пошкоджене чи знищене житло</summary><p>Державна програма компенсації за пошкоджене або знищене внаслідок бойових дій житло. Порядок звернення визначається чинними умовами програми.</p><ul><li>Перевірте, чи доступна послуга для вашої ситуації, у застосунку або порталі «Дія».</li><li>Зберігайте документи на житло та матеріали, що стосуються майна.</li></ul><p><a class="l" href="https://erecovery.diia.gov.ua/" target="_blank" rel="noopener">Інформація про єВідновлення ↗</a></p></details>
+<details id="rd4u"><summary>2. Міжнародний Реєстр збитків (RD4U): зафіксувати втрату для репарацій</summary><p>Реєстр створено для збору заяв від усіх, хто постраждав унаслідок збройної агресії Російської Федерації проти України з 24.02.2022, у межах міжнародно визнаних кордонів України. Для мешканців громади це основний спосіб зафіксувати втрату житла чи доступу до майна на тимчасово окупованій території для майбутніх репарацій.</p>
+<ol><li>Оберіть заяву зі списку.</li><li>Перейдіть на портал «Дія» й заповніть заяву.</li><li>Підпишіть електронним підписом і відправте.</li></ol>
+<div class="row"><a class="t o" href="https://diia.gov.ua/reparatsii-mizhnarodnyi-reiestr-zbytkiv" target="_blank" rel="noopener">Подати заяву в «Дії» ↗</a><a class="t" href="https://www.rd4u.coe.int/uk" target="_blank" rel="noopener">Більше про реєстр ↗</a></div>
+<p>Консультація з подання заяв: гаряча лінія ГО «Донбас СОС» <a class="l" href="tel:0800309110">0 800 309 110</a> (пн–пт, 9:00–18:00).</p></details>
+<details id="vch"><summary>3. Житловий ваучер: 2 млн грн на власне житло</summary><p class="big">2 000 000 грн</p><p>Одноразова допомога в межах програми «єВідновлення» у формі електронного житлового ваучера. Його можна спрямувати на купівлю нового житла (квартири, будинку), інвестування в будівництво, сплату першого внеску або погашення іпотеки.</p>
+<ul><li><b>Хто має право:</b> ВПО, що перемістилися з тимчасово окупованих територій, мають статус учасника бойових дій (УБД) або особи з інвалідністю внаслідок війни, не мають іншого житла на підконтрольній території України й раніше не отримували житлової компенсації від держави.</li><li><b>Особливості:</b> ваучер діє 5 років, на придбане житло накладається заборона на відчуження на 5 років. Підтверджувати стан житла в окупації не потрібно.</li><li><b>Як подати:</b> особисто або через законного представника в ЦНАПі чи в нотаріуса, а також онлайн у застосунку «Дія»: Сервіси → Послуги для ВПО → Заява про житловий ваучер.</li></ul>
+<div class="row"><a class="t o" href="#check">Перевірити своє право</a><a class="t" href="https://guide.diia.gov.ua/view/zhytlovyi-vaucher-dlia-uchasnykiv-boiovykh-dii-ta-osib-z-invalidnistiu-vnasidok-viiny-shcho-ie-vnutrishno-peremishchenymy-osobam" target="_blank" rel="noopener">Офіційні роз’яснення ↗</a></div></details></section>
+<section id="check" class="ck"><h2>Чи маю я право на ваучер?</h2><p class="sub">Швидка самоперевірка. Це орієнтир, а не рішення: відповіді нікуди не надсилаються й не зберігаються.</p><div id="ql"></div><div class="res" id="out" aria-live="polite">Дайте відповідь на всі запитання.</div></section>
+<section><h2>Консультації</h2><div class="g">
+<div class="c"><h3>Відділ з надання адміністративних послуг Новогродівської міської ради</h3><small>З питань адміністративних послуг та єВідновлення</small><a href="tel:+380992781805">099 278 18 05</a></div>
+<div class="c"><h3>Контактний центр</h3><small>Звернення та консультації для мешканців громади</small><a href="tel:+38099961719">099 961 719</a><a href="tel:+380988630718">098 863 07 18</a></div>
+<div class="c"><h3>Урядова гаряча лінія</h3><small>З питань єВідновлення та оформлення ваучера</small><a href="tel:1545">15-45</a></div>
+<div class="c"><h3>«Донбас СОС»</h3><small>Реєстр збитків, пн–пт 9:00–18:00</small><a href="tel:0800309110">0 800 309 110</a></div>
+<div class="c"><h3>Технічна підтримка «Дії»</h3><small>З технічних питань подання заяви</small><a href="https://chat.diia.gov.ua/" target="_blank" rel="noopener">Служба підтримки ↗</a></div></div>
+<p class="sub" style="margin-top:14px">Під час звернення чітко сформулюйте питання, підготуйте документи (за наявності) та контактні дані.</p></section>
+<section class="law"><h2>Нормативно-правова база</h2>
+<details><summary>Програма «єВідновлення»</summary><ol>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/2923-20#Text" target="_blank" rel="noopener">Закон України № 2923-IX про компенсацію за пошкодження та знищення окремих категорій об’єктів нерухомого майна ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/381-2023-%D0%BF#Text" target="_blank" rel="noopener">Постанова КМУ № 381 від 21.04.2023 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/600-2023-%D0%BF#Text" target="_blank" rel="noopener">Постанова КМУ № 600 від 30.05.2023 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/473-2022-%D0%BF#Text" target="_blank" rel="noopener">Постанова КМУ № 473 від 19.04.2022 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/815-2025-%D0%BF#Text" target="_blank" rel="noopener">Постанова КМУ № 815 від 07.07.2025 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/624-2023-%D0%BF#Text" target="_blank" rel="noopener">Постанова КМУ № 624 від 13.06.2023 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/380-2022-%D0%BF#Text" target="_blank" rel="noopener">Постанова КМУ № 380 від 26.03.2022 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/z0380-25#Text" target="_blank" rel="noopener">Наказ Мінрозвитку № 376 від 28.02.2025 (перелік територій) ↗</a></li></ol></details>
+<details><summary>Реєстр збитків (RD4U)</summary><ol>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/961_001-23#Text" target="_blank" rel="noopener">Резолюція Комітету Міністрів Ради Європи CM/Res(2023)3 від 12.05.2023 ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/3432-20#Text" target="_blank" rel="noopener">Закон України № 3432-IX від 08.11.2023 про приєднання до Розширеної часткової угоди ↗</a></li>
+<li><a class="l" href="https://zakon.rada.gov.ua/laws/show/365-2024-%D0%BF/ed20260604#Text" target="_blank" rel="noopener">Постанова КМУ № 365 від 29.03.2024 про подання заяв через Єдиний вебпортал ↗</a></li></ol></details>
+<details><summary>Житловий ваучер</summary><ol><li><a class="l" href="https://zakon.rada.gov.ua/laws/show/1176-2025-%D0%BF/ed20260717#Text" target="_blank" rel="noopener">Постанова КМУ № 1176 від 22.09.2025: Порядок надання допомоги для вирішення житлового питання окремим категоріям ВПО ↗</a></li></ol></details></section>
+</main><footer><div class="w">© Новогродівська громада</div></footer>
 <script>
-(()=>{const b=document.body,r=document.documentElement;let size=16;const $=id=>document.getElementById(id);
-$('down').addEventListener('click',()=>{size=Math.max(14,size-1);r.style.setProperty('--base',size+'px')});
-$('up').addEventListener('click',()=>{size=Math.min(24,size+1);r.style.setProperty('--base',size+'px')});
-[['contrast','contrast'],['font','easy-font'],['gray','gray']].forEach(([id,cls])=>$(id).addEventListener('click',()=>{const active=b.classList.toggle(cls);$(id).setAttribute('aria-pressed',String(active))}));
-$('reset').addEventListener('click',()=>{size=16;r.style.setProperty('--base','16px');b.classList.remove('contrast','easy-font','gray');['contrast','font','gray'].forEach(id=>$(id).setAttribute('aria-pressed','false'))});
-})();
-</script>
-</body></html>
+var N=[
+{n:'Моє житло пошкоджене чи знищене',t:'Програма «єВідновлення»',p:['Перевірте у «Дії», чи доступна послуга для вашого житла: це залежить від його розташування й статусу.','Зберігайте документи на житло й інші матеріали, що стосуються майна.'],l:[['Інформація про єВідновлення','https://erecovery.diia.gov.ua/']],c:[['15-45','1545']],a:'#erec'},
+{n:'Житло на окупованій території або втрачено доступ',t:'Міжнародний Реєстр збитків (RD4U)',p:['Оберіть заяву зі списку, перейдіть на портал «Дія» й заповніть її.','Підпишіть електронним підписом і відправте.','Це фіксація збитків для майбутніх репарацій, а не негайна виплата.'],l:[['Подати заяву в «Дії»','https://diia.gov.ua/reparatsii-mizhnarodnyi-reiestr-zbytkiv']],c:[['0 800 309 110','0800309110']],a:'#rd4u'},
+{n:'Я ВПО з ТОТ, маю статус УБД або інвалідність внаслідок війни',t:'Житловий ваучер на 2 млн грн',p:['Спершу пройдіть самоперевірку нижче.','Подайте заяву в застосунку «Дія» (Сервіси → Послуги для ВПО), у ЦНАПі чи в нотаріуса.'],l:[['Офіційні роз’яснення','https://guide.diia.gov.ua/view/zhytlovyi-vaucher-dlia-uchasnykiv-boiovykh-dii-ta-osib-z-invalidnistiu-vnasidok-viiny-shcho-ie-vnutrishno-peremishchenymy-osobam']],c:[['15-45','1545']],a:'#check'},
+{n:'Не знаю, з чого почати',t:'Почніть із консультації',p:['Зателефонуйте у відділ адміністративних послуг, контактний центр громади або на урядову лінію.','Підготуйте документи на житло й чітко сформулюйте питання.'],l:[],c:[['099 278 18 05','+380992781805'],['099 961 719','+38099961719'],['15-45','1545']],a:''}];
+var q=document.getElementById('q'),nb=document.getElementById('nb');
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function show(i){[].forEach.call(q.children,function(b,j){b.setAttribute('aria-pressed',j===i)});var d=N[i];nb.textContent='';nb.appendChild(el('h3',0,d.t));
+var o=el('ol');d.p.forEach(function(x){o.appendChild(el('li',0,x))});nb.appendChild(o);var r=el('div','row');
+d.c.forEach(function(x){var a=el('a','t',x[0]);a.href='tel:'+x[1];r.appendChild(a)});
+d.l.forEach(function(x){var a=el('a','t o',x[0]+' ↗');a.href=x[1];a.target='_blank';a.rel='noopener';r.appendChild(a)});
+if(d.a){var m=el('a','l','Детальніше на сторінці');m.href=d.a;m.onclick=function(){var e=document.querySelector(d.a);if(e&&e.tagName==='DETAILS')e.open=true};r.appendChild(m)}nb.appendChild(r)}
+N.forEach(function(d,i){var b=el('button',0,d.n);b.type='button';b.onclick=function(){show(i)};q.appendChild(b)});show(0);
+var Q=['Ви маєте статус ВПО й перемістилися з тимчасово окупованої території?','Ви маєте статус учасника бойових дій або особи з інвалідністю внаслідок війни?','Ні ви, ні ваш чоловік чи дружина, ні неповнолітні діти не маєте житла у власності?','Ви раніше не отримували житло чи компенсацію від держави й не подавали заяву на компенсацію за знищене житло?','У вас немає санкцій і судимості за злочини проти основ національної безпеки та проти миру й безпеки людства?'];
+var ql=document.getElementById('ql'),out=document.getElementById('out');
+Q.forEach(function(t,i){var f=el('fieldset'),g=el('legend',0,(i+1)+'. '+t),y=el('div','yn');f.appendChild(g);
+['Так','Ні'].forEach(function(v){var l=el('label'),r=el('input');r.type='radio';r.name='q'+i;r.value=v;r.onchange=chk;l.appendChild(r);l.appendChild(document.createTextNode(v));y.appendChild(l)});f.appendChild(y);ql.appendChild(f)});
+function chk(){var a=0,bad=[];Q.forEach(function(t,i){var s=document.querySelector('input[name=q'+i+']:checked');if(s){a++;if(s.value==='Ні')bad.push(i+1)}});
+if(a<Q.length){out.className='res';out.textContent='Дайте відповідь на всі запитання ('+a+' з '+Q.length+').';return}
+if(!bad.length){out.className='res ok';out.textContent='За цими відповідями ви, імовірно, підпадаєте під умови. Подайте заяву в «Дії», ЦНАПі чи в нотаріуса, а остаточне рішення ухвалює держава.'}
+else{out.className='res no';out.textContent='Схоже, умова не виконується (пункти: '+bad.join(', ')+'). Умови можуть мати винятки, тож уточніть у ЦНАПі чи на гарячій лінії 15-45.'}}
+var fs=100;function sz(){document.documentElement.style.fontSize=fs+'%'}
+document.getElementById('am').onclick=function(){fs=Math.max(80,fs-10);sz()};document.getElementById('ap').onclick=function(){fs=Math.min(150,fs+10);sz()};
+var tg=document.querySelectorAll('.tb [data-m]');[].forEach.call(tg,function(b){b.onclick=function(){var on=document.body.classList.toggle(b.dataset.m);b.setAttribute('aria-pressed',on)}});
+document.getElementById('rs').onclick=function(){fs=100;sz();[].forEach.call(tg,function(b){document.body.classList.remove(b.dataset.m);b.setAttribute('aria-pressed','false')})};
+</script></body></html>
