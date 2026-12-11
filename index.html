@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Інформація для мешканців Новогродівської громади щодо пошкодженого та знищеного внаслідок війни житла, державних програм підтримки й консультацій.">
+<title>Житло та майно, пошкоджене внаслідок війни | Новогродівська громада</title>
+<style>
+:root{--ink:#101828;--muted:#667085;--brand:#263f63;--deep:#1b304d;--mint:#e8eef5;--paper:#f4f6f9;--line:#dce3eb;--white:#fff;--focus:#d6b66d;--base:16px}
+*{box-sizing:border-box}html{font-size:var(--base);scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
+a{color:#1b304d;text-underline-offset:3px}a:hover{color:#263f63}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-5rem;background:#fff;color:#111;padding:.75rem 1rem;border-radius:.5rem;z-index:20}.skip:focus{top:1rem}
+.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+.top{background:var(--deep);color:#e8eef5;font-size:.9rem}.top .wrap{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding: .8rem 0}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.2}.mark{width:44px;height:44px;border-radius:14px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.2rem}.brand small{display:block;color:var(--muted);font-weight:500;font-size:.76rem;margin-top:.2rem}
+.tools{display:flex;gap:.4rem;flex-wrap:wrap}.tools button{border:1px solid #cbd5e1;background:#fff;color:#16345c;border-radius:999px;padding:.45rem .7rem;min-height:40px;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer}.tools button[aria-pressed=true],.tools button:hover{background:var(--mint);border-color:var(--brand)}
+.hero{background:linear-gradient(115deg,#1b304d,#263f63 65%,#8da3bd);color:#fff;padding:clamp(3rem,7vw,5.2rem) 0;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff30;border-radius:50%;right:-100px;top:-230px;box-shadow:0 0 0 40px #ffffff09,0 0 0 80px #ffffff08}
+.hero .wrap{position:relative;z-index:1;max-width:1100px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#dceaff}
+h1{font-size:clamp(2.35rem,5vw,4rem);line-height:1.08;letter-spacing:-.035em;margin:.7rem 0 1rem}.hero p{font-size:clamp(1.05rem,2vw,1.2rem);max-width:760px;color:#edf4ff;margin:0}
+main{padding:2.7rem 0 4rem}.intro{display:grid;grid-template-columns:1.25fr .75fr;gap:1.5rem;align-items:stretch;margin-bottom:2.4rem}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 .8rem}h3{font-size:1.15rem;line-height:1.35;margin:0 0 .6rem}
+.lead{font-size:1.08rem;color:#405665}.notice{background:var(--mint);border-left:4px solid var(--brand);padding:1.2rem 1.35rem;border-radius:0 14px 14px 0}.notice strong{display:block;margin-bottom:.35rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem;margin:1.2rem 0;box-shadow:0 5px 18px #16345c0d}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.25rem}.step-num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--mint);color:var(--brand);font-weight:850;margin-bottom:.7rem}
+.cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--brand);color:#fff!important;text-decoration:none;font-weight:800;padding:.85rem 1.15rem;border-radius:999px;margin-top:.4rem}.cta:hover{background:var(--deep)}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.contact-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.25rem}.contact-card p{color:var(--muted);margin:.3rem 0}.phone{font-size:1.2rem;font-weight:800;display:inline-block;margin:.3rem .7rem .3rem 0}
+.laws{padding-left:1.25rem}.laws li{padding:.35rem 0 .55rem}.small-note{font-size:.92rem;color:var(--muted);background:#e8eef5;border-radius:12px;padding:1rem 1.1rem;margin-top:1.2rem}
+footer{background:#073b91;color:#e5efff;padding:1.5rem 0;font-size:.9rem}
+body.contrast{--ink:#000;--muted:#111;--brand:#000;--deep:#000;--mint:#ff0;--paper:#fff;--line:#000}body.contrast .hero,body.contrast footer,body.contrast .top{background:#000!important;color:#fff}body.contrast .hero p{color:#fff}body.contrast .panel,body.contrast .step,body.contrast .contact-card,body.contrast .notice{background:#fff;color:#000;border:2px solid #000}body.contrast .panel p,body.contrast .contact-card p{color:#000}
+body.gray{filter:grayscale(1)}body.easy-font,body.easy-font *{font-family:Arial,Verdana,sans-serif!important;letter-spacing:.015em}
+@media(max-width:760px){.intro{grid-template-columns:1fr}.contact-grid,.steps{grid-template-columns:1fr}.top .wrap{padding:.5rem 0;align-items:flex-start;flex-direction:column;gap:.15rem}.tools{width:100%}.tools button{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти до основного вмісту</a>
+<div class="top"><div class="wrap"><span>Новогродівська громада</span><span>Інформація та консультації для мешканців</span></div></div>
+<header><div class="wrap head">
+<a class="brand" href="#top" aria-label="Житло та майно — на початок сторінки"><span class="mark" aria-hidden="true">⌂</span><span>Житло та майно<small>Інформація для мешканців громади</small></span></a>
+<div class="tools" role="group" aria-label="Налаштування доступності">
+<button id="down" type="button" aria-label="Зменшити розмір тексту">A−</button><button id="up" type="button" aria-label="Збільшити розмір тексту">A+</button><button id="contrast" type="button" aria-pressed="false">Контраст</button><button id="font" type="button" aria-pressed="false">Читабельний шрифт</button><button id="gray" type="button" aria-pressed="false">Без кольору</button><button id="reset" type="button">Скинути</button>
+</div></div></header>
+<section class="hero" id="top"><div class="wrap"><div class="eyebrow">Інформація для мешканців Новогродівської громади</div><h1>Житло та майно, пошкоджене внаслідок війни</h1><p>Державні механізми підтримки, важлива інформація, консультації та корисні контакти для власників житла.</p></div></section>
+<main id="main"><div class="wrap">
+<section class="intro" aria-labelledby="about">
+<div><h2 id="about">Інформація для мешканців громади</h2><p class="lead">Війна завдала значної шкоди житлу українців. Для власників пошкоджених або знищених осель держава передбачає механізми фіксації збитків і житлової підтримки.</p><p>На цій сторінці зібрано довідкову інформацію про державну програму «єВідновлення», консультаційні контакти та нормативно-правові акти. Інформація стосується також мешканців Новогродівської громади, які через окупацію були змушені виїхати та вирішують житлові питання.</p></div>
+<aside class="notice"><strong>Важливо для мешканців Новогродівської громади</strong>Громада перебуває в тимчасовій окупації. Можливість скористатися конкретною процедурою залежить від місця розташування житла, його статусу та чинних державних правил. Перед поданням заяви обов’язково перевіряйте актуальні умови на офіційних ресурсах. Не сприймайте загальну інструкцію як підтвердження доступності послуги для житла на тимчасово окупованій території.</aside>
+</section>
+
+<section aria-labelledby="apply"><h2 id="apply">Державна програма «єВідновлення»</h2><p class="lead">«єВідновлення» — державна програма компенсації за пошкоджене або знищене внаслідок бойових дій житло. Порядок звернення та можливість отримання компенсації визначаються чинними умовами програми.</p><h3>Де перевірити інформацію та умови подання заяви?</h3><div class="steps">
+<article class="step"><span class="step-num" aria-hidden="true">01</span><h3>Мобільний застосунок «Дія»</h3><p>Перевірте наявність послуги «єВідновлення», умови її використання та доступність для вашої ситуації.</p></article>
+<article class="step"><span class="step-num" aria-hidden="true">02</span><h3>Портал «Дія»</h3><p>Ознайомтеся з офіційними умовами програми та актуальними роз’ясненнями.</p><a class="cta" href="https://erecovery.diia.gov.ua/" target="_blank" rel="noopener noreferrer">Інформація про єВідновлення <span aria-hidden="true">↗</span></a></article>
+</div></section>
+
+<section class="panel" aria-labelledby="prep"><h2 id="prep">Що варто врахувати?</h2><ul class="laws"><li>Перевіряйте актуальні умови державних програм на офіційних ресурсах: правила та доступність окремих процедур можуть змінюватися.</li><li>Якщо ви перебуваєте за межами громади, скористайтеся дистанційними каналами консультацій, зазначеними на цій сторінці.</li><li>Зберігайте наявні документи на житло та інші матеріали, які можуть стосуватися вашого майна. Перелік документів, необхідних для конкретної процедури, уточнюйте в офіційних джерелах.</li></ul></section>
+
+<section class="panel" aria-labelledby="consult"><h2 id="consult">Консультації для мешканців громади</h2><div class="contact-grid">
+<article class="contact-card"><h3>Відділ з надання адміністративних послуг Новогродівської міської ради</h3><p>З питань адміністративних послуг та інформації щодо програми «єВідновлення».</p><a class="phone" href="tel:+380992781805">099 278 18 05</a></article>
+<article class="contact-card"><h3>Контактний центр</h3><p>Звернення та консультації для мешканців громади.</p><a class="phone" href="tel:+38099961719">099 961 719</a><a class="phone" href="tel:+380988630718">098 863 07 18</a></article>
+</div></section>
+
+<section class="panel" aria-labelledby="legal"><h2 id="legal">Нормативно-правова база</h2><p>Програма «єВідновлення» регулюється такими основними нормативними актами:</p>
+<ol class="laws">
+<li><a href="https://zakon.rada.gov.ua/laws/show/2923-20#Text" target="_blank" rel="noopener noreferrer">Закон України № 2923-IX «Про компенсацію за пошкодження та знищення окремих категорій об’єктів нерухомого майна внаслідок бойових дій, терористичних актів, диверсій, спричинених збройною агресією Російської Федерації проти України…»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/381-2023-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 381 від 21.04.2023 «Про затвердження Порядку надання компенсації для відновлення окремих категорій об’єктів нерухомого майна…»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/600-2023-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 600 від 30.05.2023 «Про затвердження Порядку надання компенсації за знищені об’єкти нерухомого майна»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/473-2022-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 473 від 19.04.2022 «Про затвердження Порядку виконання невідкладних робіт щодо ліквідації наслідків збройної агресії Російської Федерації…»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/815-2025-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 815 від 07.07.2025 «Деякі питання проведення дистанційного обстеження знищених окремих категорій об’єктів нерухомого майна…»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/624-2023-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 624 від 13.06.2023 «Деякі питання забезпечення функціонування Державного реєстру майна, пошкодженого та знищеного…»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/380-2022-%D0%BF#Text" target="_blank" rel="noopener noreferrer">Постанова Кабінету Міністрів України № 380 від 26.03.2022 «Про збір, обробку та облік інформації про пошкоджене та знищене нерухоме майно…»</a></li>
+<li><a href="https://zakon.rada.gov.ua/laws/show/z0380-25#Text" target="_blank" rel="noopener noreferrer">Наказ Міністерства розвитку громад та територій України № 376 від 28.02.2025 «Про затвердження Переліку територій, на яких ведуться (велися) бойові дії або тимчасово окупованих Російською Федерацією»</a></li>
+</ol>
+</section>
+
+<section class="panel" aria-labelledby="contacts"><h2 id="contacts">Державні консультаційні ресурси</h2><div class="contact-grid">
+<article class="contact-card"><h3>Урядова гаряча лінія</h3><p>З питань щодо програми «єВідновлення».</p><a class="phone" href="tel:1545">15-45</a></article>
+<article class="contact-card"><h3>Технічна підтримка «Дії»</h3><p>З технічних питань щодо подання заяви.</p><a class="cta" href="https://chat.diia.gov.ua/" target="_blank" rel="noopener noreferrer">Перейти до служби підтримки <span aria-hidden="true">↗</span></a></article>
+</div>
+<p class="small-note">При зверненні будьте готові чітко сформулювати своє питання або проблему, надати необхідні документи (за наявності) та свої контактні дані.</p>
+</section>
+</div></main>
+<footer><div class="wrap">© Новогродівська громада</div></footer>
+<script>
+(()=>{const b=document.body,r=document.documentElement;let size=16;const $=id=>document.getElementById(id);
+$('down').addEventListener('click',()=>{size=Math.max(14,size-1);r.style.setProperty('--base',size+'px')});
+$('up').addEventListener('click',()=>{size=Math.min(24,size+1);r.style.setProperty('--base',size+'px')});
+[['contrast','contrast'],['font','easy-font'],['gray','gray']].forEach(([id,cls])=>$(id).addEventListener('click',()=>{const active=b.classList.toggle(cls);$(id).setAttribute('aria-pressed',String(active))}));
+$('reset').addEventListener('click',()=>{size=16;r.style.setProperty('--base','16px');b.classList.remove('contrast','easy-font','gray');['contrast','font','gray'].forEach(id=>$(id).setAttribute('aria-pressed','false'))});
+})();
+</script>
+</body></html>
